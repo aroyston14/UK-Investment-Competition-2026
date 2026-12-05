@@ -1,0 +1,11 @@
+date,status,name,currency,price,units,value_ccy,weight_pct
+2026-11-11,held,Cash,GBP,1.0,702.40,702.40,0.71
+2026-11-11,held,iShares UK Gilts 0-5yr ETF GBP Acc,GBP,5.68,5451,30964.95,31.17
+2026-11-11,held,iShares Core GBP Corp Bond ETF GBP Dist,GBP,118.50,250,29624.53,29.82
+2026-11-11,held,iShares Diversified Commodity Swap ETF,USD,9.95,1866,18562.03,14.07
+2026-11-11,held,iShares £ Index-Linked Gilts ETF GBP Dist,GBP,10.95,608,6656.32,6.70
+2026-11-11,held,Vanguard U.K. Gilt ETF GBP Acc,GBP,20.59,246,5065.16,5.10
+2026-11-11,held,iShares MSCI World GBP Hedged ETF Acc,GBP,132.36,30,3970.95,4.00
+2026-11-11,held,iShares MSCI Europe ex-UK GBPH ETF Dist,GBP,9.65,368,3550.57,3.57
+2026-11-11,held,iShares Core FTSE 100 ETF GBP Acc,GBP,221.22,15,3318.27,3.34
+2026-11-11,held,iShares Core MSCI EM IMI ETF USD Acc,USD,49.86,40,1994.58,1.51

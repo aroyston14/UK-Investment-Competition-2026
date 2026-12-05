@@ -1,0 +1,9 @@
+key,name,side,gbp_amount,units_approx,price_ccy,target_w,current_w
+CASH,Royal London Short Term Money Mkt X Acc,SELL,1096.0,1047,GBP 1.0464,0.0,0.011
+CORP,iShares Core GBP Corp Bond,BUY,5906.0,50,GBP 117.12,0.285,0.2257
+EM,iShares Core MSCI EM IMI (Acc),SELL,2156.0,57,USD 50.90,0.0154,0.037
+EUXUK_H,iShares MSCI Europe ex-UK GBP Hedged,SELL,1045.0,113,GBP 9.25,0.0342,0.0447
+FTSE100,iShares Core FTSE 100 (Acc),SELL,1239.0,6,GBP 219.84,0.0339,0.0463
+GILTS05,iShares UK Gilts 0-5yr (Acc),SELL,2667.0,471,GBP 5.66,0.3697,0.3965
+LINKERS,iShares GBP Index-Linked Gilts,BUY,3164.0,288,GBP 10.97,0.0797,0.0479
+WORLD_H,iShares MSCI World GBP Hedged (Acc),SELL,1162.0,9,GBP 133.08,0.0404,0.0521

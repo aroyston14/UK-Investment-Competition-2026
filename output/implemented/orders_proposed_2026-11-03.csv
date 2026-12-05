@@ -1,0 +1,6 @@
+key,name,side,gbp_amount,units_approx,price_ccy,target_w,current_w
+COMMOD,iShares Diversified Commodity Swap,BUY,1086.0,141,USD 10.33,0.1442,0.1333
+CORP,iShares Core GBP Corp Bond,BUY,947.0,8,GBP 118.03,0.2961,0.2866
+GILTS,Vanguard U.K. Gilt (Acc),BUY,5036.0,246,GBP 20.51,0.0505,0.0
+GILTS05,iShares UK Gilts 0-5yr (Acc),SELL,6019.0,1060,GBP 5.68,0.3106,0.371
+LINKERS,iShares GBP Index-Linked Gilts,SELL,1273.0,115,GBP 11.08,0.0675,0.0803

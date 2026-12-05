@@ -1,0 +1,9 @@
+key,name,side,gbp_amount,units_approx,price_ccy,target_w,current_w
+COMMOD,iShares Diversified Commodity Swap,BUY,4665.0,576,USD 10.76,0.1778,0.1311
+CORP,iShares Core GBP Corp Bond,BUY,3226.0,27,GBP 117.56,0.0958,0.0635
+EM,iShares Core MSCI EM IMI (Acc),BUY,1865.0,48,USD 51.95,0.0566,0.0379
+EUXUK_H,iShares MSCI Europe ex-UK GBP Hedged,BUY,557.0,60,GBP 9.33,0.075,0.0694
+GILTS05,iShares UK Gilts 0-5yr (Acc),BUY,7798.0,1380,GBP 5.65,0.25,0.172
+GOLD,iShares Physical Gold ETC,SELL,1520.0,25,USD 79.30,0.0,0.0152
+LINKERS,iShares GBP Index-Linked Gilts,BUY,5593.0,read price on order screen,GBP,0.0559,0.0
+WORLD_H,iShares MSCI World GBP Hedged (Acc),BUY,770.0,6,GBP 134.66,0.0851,0.0774
